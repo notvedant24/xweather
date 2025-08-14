@@ -1,0 +1,40 @@
+.app {
+  background-color: #eef8ff;
+  padding: 20px;
+  border-radius: 5px;
+  width: fit-content;
+  margin: auto;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.weather-cards {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.weather-card {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
